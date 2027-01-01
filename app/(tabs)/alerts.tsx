@@ -1,9 +1,11 @@
 import { StyleSheet, Text, View } from 'react-native';
 
+import { textStyles } from '../../components/theme';
+
 export default function Alerts() {
   return (
     <View style={styles.screen}>
-      <Text>No alerts yet</Text>
+      <Text style={textStyles.body}>No alerts yet</Text>
     </View>
   );
 }

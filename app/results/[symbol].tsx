@@ -1,12 +1,14 @@
 import { useLocalSearchParams } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 
+import { textStyles } from '../../components/theme';
+
 export default function Results() {
   const { symbol } = useLocalSearchParams<{ symbol: string }>();
 
   return (
     <View style={styles.screen}>
-      <Text>{symbol} results</Text>
+      <Text style={textStyles.title}>{symbol} results</Text>
     </View>
   );
 }
