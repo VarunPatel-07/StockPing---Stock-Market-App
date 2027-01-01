@@ -1,0 +1,56 @@
+[
+  {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Services",
+    "price": 2506.0,
+    "changePercent": -0.51,
+    "priceDate": "2027-01-01",
+    "isSamplePrice": false,
+    "resultsOut": true
+  },
+  {
+    "symbol": "TATAPOWER",
+    "name": "Tata Power",
+    "price": 400.0,
+    "changePercent": 1.25,
+    "priceDate": "2027-01-01",
+    "isSamplePrice": true,
+    "resultsOut": true
+  },
+  {
+    "symbol": "INFY",
+    "name": "Infosys",
+    "price": 1500.0,
+    "changePercent": 0.4,
+    "priceDate": "2027-01-01",
+    "isSamplePrice": true,
+    "resultsOut": false
+  },
+  {
+    "symbol": "HDFCBANK",
+    "name": "HDFC Bank",
+    "price": 1000.0,
+    "changePercent": -0.35,
+    "priceDate": "2027-01-01",
+    "isSamplePrice": true,
+    "resultsOut": false
+  },
+  {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries",
+    "price": 1450.0,
+    "changePercent": 0.85,
+    "priceDate": "2027-01-01",
+    "isSamplePrice": true,
+    "resultsOut": false
+  },
+  {
+    "symbol": "ITC",
+    "name": "ITC",
+    "price": 420.0,
+    "changePercent": 0,
+    "priceDate": "2027-01-01",
+    "isSamplePrice": true,
+    "resultsOut": false
+  }
+]
