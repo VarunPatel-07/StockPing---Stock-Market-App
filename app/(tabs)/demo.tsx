@@ -1,9 +1,11 @@
 import { StyleSheet, Text, View } from 'react-native';
 
+import { textStyles } from '../../components/theme';
+
 export default function DemoControls() {
   return (
     <View style={styles.screen}>
-      <Text>Demo actions will appear here</Text>
+      <Text style={textStyles.body}>Demo actions will appear here</Text>
     </View>
   );
 }
