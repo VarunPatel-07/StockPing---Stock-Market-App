@@ -11,6 +11,7 @@ export const colors = {
 
 export const textStyles = StyleSheet.create({
   title: { fontSize: 20, fontWeight: '600', color: colors.text },
+  heading: { fontSize: 16, fontWeight: '600', color: colors.text },
   body: { fontSize: 16, color: colors.text },
   caption: { fontSize: 13, color: colors.mutedText },
   action: { fontSize: 16, fontWeight: '600', color: colors.green },

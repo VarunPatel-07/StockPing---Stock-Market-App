@@ -8,6 +8,8 @@ export type Company = {
   priceDate: string;
   isSamplePrice: boolean;
   resultsOut: boolean;
+  whatChanged: string;
+  keyNumbers: { label: string; value: string }[];
 };
 
 export const companies: Company[] = companiesJson;

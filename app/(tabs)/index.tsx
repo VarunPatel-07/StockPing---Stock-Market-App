@@ -20,7 +20,7 @@ export default function MyStocks() {
           style={({ pressed }) => [styles.row, pressed && styles.pressed]}
         >
           <View style={styles.details}>
-            <Text style={[textStyles.body, styles.name]}>{company.name}</Text>
+            <Text style={textStyles.heading}>{company.name}</Text>
             <Text style={textStyles.caption}>Updated {formatDate(company.priceDate)}</Text>
             {company.isSamplePrice && <Text style={textStyles.caption}>Sample price</Text>}
             {company.resultsOut && <Text style={styles.resultsTag}>Results out</Text>}
@@ -48,7 +48,6 @@ const styles = StyleSheet.create({
   },
   pressed: { opacity: 0.6 },
   details: { flexGrow: 1, flexShrink: 1, flexBasis: 160, gap: 4 },
-  name: { fontWeight: '600' },
   price: { alignItems: 'flex-end', gap: 4 },
   resultsTag: {
     alignSelf: 'flex-start',

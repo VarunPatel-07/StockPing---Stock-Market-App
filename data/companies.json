@@ -6,7 +6,14 @@
     "changePercent": -0.51,
     "priceDate": "2027-01-01",
     "isSamplePrice": false,
-    "resultsOut": true
+    "resultsOut": true,
+    "whatChanged": "Q2 FY27 results are out. Revenue was ₹73,188 Cr, up 11.2% from last year.",
+    "keyNumbers": [
+      { "label": "Market cap", "value": "₹9,06,000 Cr" },
+      { "label": "Price to earnings", "value": "18.0" },
+      { "label": "52-week high", "value": "₹3,400.00" },
+      { "label": "52-week low", "value": "₹2,300.00" }
+    ]
   },
   {
     "symbol": "TATAPOWER",
@@ -15,7 +22,14 @@
     "changePercent": 1.25,
     "priceDate": "2027-01-01",
     "isSamplePrice": true,
-    "resultsOut": true
+    "resultsOut": true,
+    "whatChanged": "Q2 FY27 results are out. Revenue from operations was ₹19,635.94 Cr.",
+    "keyNumbers": [
+      { "label": "Market cap", "value": "₹1,28,000 Cr" },
+      { "label": "Price to earnings", "value": "30.0" },
+      { "label": "52-week high", "value": "₹450.00" },
+      { "label": "52-week low", "value": "₹340.00" }
+    ]
   },
   {
     "symbol": "INFY",
@@ -24,7 +38,14 @@
     "changePercent": 0.4,
     "priceDate": "2027-01-01",
     "isSamplePrice": true,
-    "resultsOut": false
+    "resultsOut": false,
+    "whatChanged": "No new results in this demo.",
+    "keyNumbers": [
+      { "label": "Market cap", "value": "₹6,22,000 Cr" },
+      { "label": "Price to earnings", "value": "22.0" },
+      { "label": "52-week high", "value": "₹1,850.00" },
+      { "label": "52-week low", "value": "₹1,350.00" }
+    ]
   },
   {
     "symbol": "HDFCBANK",
@@ -33,7 +54,14 @@
     "changePercent": -0.35,
     "priceDate": "2027-01-01",
     "isSamplePrice": true,
-    "resultsOut": false
+    "resultsOut": false,
+    "whatChanged": "No new results in this demo.",
+    "keyNumbers": [
+      { "label": "Market cap", "value": "₹15,35,000 Cr" },
+      { "label": "Price to earnings", "value": "20.0" },
+      { "label": "52-week high", "value": "₹1,080.00" },
+      { "label": "52-week low", "value": "₹880.00" }
+    ]
   },
   {
     "symbol": "RELIANCE",
@@ -42,7 +70,14 @@
     "changePercent": 0.85,
     "priceDate": "2027-01-01",
     "isSamplePrice": true,
-    "resultsOut": false
+    "resultsOut": false,
+    "whatChanged": "No new results in this demo.",
+    "keyNumbers": [
+      { "label": "Market cap", "value": "₹19,60,000 Cr" },
+      { "label": "Price to earnings", "value": "24.0" },
+      { "label": "52-week high", "value": "₹1,620.00" },
+      { "label": "52-week low", "value": "₹1,250.00" }
+    ]
   },
   {
     "symbol": "ITC",
@@ -51,6 +86,13 @@
     "changePercent": 0,
     "priceDate": "2027-01-01",
     "isSamplePrice": true,
-    "resultsOut": false
+    "resultsOut": false,
+    "whatChanged": "No new results in this demo.",
+    "keyNumbers": [
+      { "label": "Market cap", "value": "₹5,26,000 Cr" },
+      { "label": "Price to earnings", "value": "25.0" },
+      { "label": "52-week high", "value": "₹470.00" },
+      { "label": "52-week low", "value": "₹380.00" }
+    ]
   }
 ]
