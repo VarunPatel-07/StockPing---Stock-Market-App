@@ -5,7 +5,7 @@ import Svg, { Circle, Polyline } from 'react-native-svg';
 import { formatPrice } from '../lib/format';
 import { colors, spacing, textStyles } from './theme';
 
-const HEIGHT = 96;
+const HEIGHT = 160;
 // Space at the edges so the line and the last dot are not cut off.
 const EDGE = 8;
 
@@ -25,11 +25,14 @@ export function PriceChart({ prices }: { prices: number[] }) {
 
   return (
     <View style={styles.chart}>
-      <Text style={textStyles.body}>
-        From {formatPrice(prices[0])} to {formatPrice(prices[prices.length - 1])} over {prices.length} trading days
-      </Text>
       <Text style={textStyles.caption}>High {formatPrice(high)}</Text>
-      <View style={styles.plot} onLayout={(event) => setWidth(event.nativeEvent.layout.width)}>
+      <View
+        style={styles.plot}
+        onLayout={(event) => setWidth(event.nativeEvent.layout.width)}
+        accessible
+        accessibilityRole="image"
+        accessibilityLabel={`Price line from ${formatPrice(prices[0])} to ${formatPrice(prices[prices.length - 1])} over ${prices.length} trading days`}
+      >
         {width > 0 && (
           <Svg width={width} height={HEIGHT}>
             <Polyline

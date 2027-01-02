@@ -14,6 +14,7 @@ export const spacing = {
   xs: 4,
   sm: 8,
   md: 16,
+  lg: 24,
   xl: 32,
 };
 
@@ -25,5 +26,5 @@ export const textStyles = StyleSheet.create({
   action: { fontSize: 16, fontWeight: '600', color: colors.green },
   // tabular-nums gives every digit the same width, so prices line up and do not jump.
   number: { fontSize: 16, fontWeight: '600', color: colors.text, fontVariant: ['tabular-nums'] },
-  largeNumber: { fontSize: 36, fontWeight: '700', color: colors.text, fontVariant: ['tabular-nums'] },
+  largeNumber: { fontSize: 40, fontWeight: '700', color: colors.text, fontVariant: ['tabular-nums'] },
 });

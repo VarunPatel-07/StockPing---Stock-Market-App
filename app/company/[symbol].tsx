@@ -1,10 +1,11 @@
-import { Link, useLocalSearchParams } from 'expo-router';
+import { Link, Stack, useLocalSearchParams } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { ExpandableSection } from '../../components/ExpandableSection';
 import { PriceChange } from '../../components/PriceChange';
 import { PriceChart } from '../../components/PriceChart';
-import { spacing, textStyles } from '../../components/theme';
+import { SectionHeading } from '../../components/SectionHeading';
+import { colors, spacing, textStyles } from '../../components/theme';
 import { companies } from '../../data/companies';
 import { formatDate, formatPrice } from '../../lib/format';
 
@@ -14,29 +15,30 @@ export default function Company() {
 
   if (!company) {
     return (
-      <View style={styles.screen}>
+      <View style={styles.notFound}>
         <Text style={textStyles.body}>Company not found</Text>
       </View>
     );
   }
 
   return (
-    <ScrollView contentContainerStyle={styles.screen}>
-      <View style={styles.section}>
-        <Text style={textStyles.caption}>Demo data</Text>
+    <ScrollView contentContainerStyle={styles.page}>
+      <Stack.Screen options={{ title: company.symbol }} />
+
+      <View style={styles.summary}>
         <Text style={textStyles.title} accessibilityRole="header">
           {company.name}
         </Text>
         <Text style={textStyles.largeNumber}>{formatPrice(company.price)}</Text>
-        <PriceChange changePercent={company.changePercent} />
-        <Text style={textStyles.caption}>Updated {formatDate(company.priceDate)}</Text>
-        {company.isSamplePrice && <Text style={textStyles.caption}>Sample price</Text>}
+        <View style={styles.priceDetails}>
+          <PriceChange changePercent={company.changePercent} />
+          <Text style={textStyles.caption}>Updated {formatDate(company.priceDate)}</Text>
+        </View>
+        <Text style={textStyles.caption}>Demo data{company.isSamplePrice && ' · Sample price'}</Text>
       </View>
 
       <View style={styles.section}>
-        <Text style={textStyles.heading} accessibilityRole="header">
-          What changed
-        </Text>
+        <SectionHeading title="What changed" />
         <Text style={textStyles.body}>{company.whatChanged}</Text>
         {company.resultsOut && (
           <Link href={`/results/${company.symbol}`} style={[textStyles.action, styles.link]}>
@@ -46,18 +48,7 @@ export default function Company() {
       </View>
 
       <View style={styles.section}>
-        <Text style={textStyles.heading} accessibilityRole="header">
-          Recent prices
-        </Text>
-        <Text style={textStyles.caption}>Sample data</Text>
-        <PriceChart prices={company.recentPrices} />
-      </View>
-
-      <View style={styles.section}>
-        <Text style={textStyles.heading} accessibilityRole="header">
-          Key numbers
-        </Text>
-        <Text style={textStyles.caption}>Sample data</Text>
+        <SectionHeading title="Key numbers" note="Sample data" />
         <View style={styles.keyNumbers}>
           {company.keyNumbers.map((item) => (
             // "accessible" makes a screen reader say the label and value together.
@@ -67,6 +58,11 @@ export default function Company() {
             </View>
           ))}
         </View>
+      </View>
+
+      <View style={styles.section}>
+        <SectionHeading title={`Last ${company.recentPrices.length} trading days`} note="Sample data" />
+        <PriceChart prices={company.recentPrices} />
       </View>
 
       <View>
@@ -93,10 +89,18 @@ export default function Company() {
 }
 
 const styles = StyleSheet.create({
-  screen: { padding: spacing.md, gap: spacing.xl },
-  section: { gap: spacing.sm },
-  // Makes the link about 50 points tall, so it is easy to tap.
-  link: { paddingVertical: spacing.md },
+  page: { paddingHorizontal: spacing.md, paddingBottom: spacing.xl },
+  notFound: { padding: spacing.md },
+  summary: { paddingVertical: spacing.lg, gap: spacing.xs },
+  priceDetails: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'baseline', columnGap: spacing.sm },
+  section: {
+    gap: spacing.md,
+    paddingVertical: spacing.lg,
+    borderTopWidth: StyleSheet.hairlineWidth,
+    borderTopColor: colors.line,
+  },
+  // The padding makes the link easy to tap. The negative margin keeps the gap around it small.
+  link: { paddingVertical: spacing.md, marginVertical: -spacing.md },
   keyNumbers: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
   keyNumber: { flexGrow: 1, flexBasis: '40%', gap: spacing.xs },
 });
