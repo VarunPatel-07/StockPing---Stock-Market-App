@@ -2,7 +2,8 @@ import { Link, useLocalSearchParams } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { PriceChange } from '../../components/PriceChange';
-import { textStyles } from '../../components/theme';
+import { PriceChart } from '../../components/PriceChart';
+import { spacing, textStyles } from '../../components/theme';
 import { companies } from '../../data/companies';
 import { formatDate, formatPrice } from '../../lib/format';
 
@@ -37,10 +38,18 @@ export default function Company() {
         </Text>
         <Text style={textStyles.body}>{company.whatChanged}</Text>
         {company.resultsOut && (
-          <Link href={`/results/${company.symbol}`} style={textStyles.action}>
+          <Link href={`/results/${company.symbol}`} style={[textStyles.action, styles.link]}>
             See results
           </Link>
         )}
+      </View>
+
+      <View style={styles.section}>
+        <Text style={textStyles.heading} accessibilityRole="header">
+          Recent prices
+        </Text>
+        <Text style={textStyles.caption}>Sample data</Text>
+        <PriceChart prices={company.recentPrices} />
       </View>
 
       <View style={styles.section}>
@@ -63,8 +72,10 @@ export default function Company() {
 }
 
 const styles = StyleSheet.create({
-  screen: { padding: 16, gap: 32 },
-  section: { gap: 8 },
-  keyNumbers: { flexDirection: 'row', flexWrap: 'wrap', gap: 16 },
-  keyNumber: { flexGrow: 1, flexBasis: '40%', gap: 4 },
+  screen: { padding: spacing.md, gap: spacing.xl },
+  section: { gap: spacing.sm },
+  // Makes the link about 50 points tall, so it is easy to tap.
+  link: { paddingVertical: spacing.md },
+  keyNumbers: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
+  keyNumber: { flexGrow: 1, flexBasis: '40%', gap: spacing.xs },
 });

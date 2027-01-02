@@ -2,7 +2,7 @@ import { router } from 'expo-router';
 import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 
 import { PriceChange } from '../../components/PriceChange';
-import { colors, textStyles } from '../../components/theme';
+import { colors, spacing, textStyles } from '../../components/theme';
 import { companies } from '../../data/companies';
 import { formatDate, formatPrice } from '../../lib/format';
 
@@ -36,23 +36,23 @@ export default function MyStocks() {
 }
 
 const styles = StyleSheet.create({
-  list: { padding: 16 },
+  list: { padding: spacing.md },
   row: {
     flexDirection: 'row',
     // With large text, the price moves below the name instead of being cut off.
     flexWrap: 'wrap',
-    gap: 12,
-    paddingVertical: 16,
+    gap: spacing.md,
+    paddingVertical: spacing.md,
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: colors.line,
   },
   pressed: { opacity: 0.6 },
-  details: { flexGrow: 1, flexShrink: 1, flexBasis: 160, gap: 4 },
-  price: { alignItems: 'flex-end', gap: 4 },
+  details: { flexGrow: 1, flexShrink: 1, flexBasis: 160, gap: spacing.xs },
+  price: { alignItems: 'flex-end', gap: spacing.xs },
   resultsTag: {
     alignSelf: 'flex-start',
-    paddingHorizontal: 8,
-    paddingVertical: 2,
+    paddingHorizontal: spacing.sm,
+    paddingVertical: spacing.xs,
     borderRadius: 4,
     backgroundColor: colors.line,
     color: colors.text,

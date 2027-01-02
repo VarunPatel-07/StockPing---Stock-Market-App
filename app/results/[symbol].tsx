@@ -1,7 +1,7 @@
 import { useLocalSearchParams } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 
-import { textStyles } from '../../components/theme';
+import { spacing, textStyles } from '../../components/theme';
 
 export default function Results() {
   const { symbol } = useLocalSearchParams<{ symbol: string }>();
@@ -14,5 +14,5 @@ export default function Results() {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, padding: 16 },
+  screen: { flex: 1, padding: spacing.md },
 });

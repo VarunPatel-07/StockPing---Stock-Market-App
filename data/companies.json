@@ -8,6 +8,7 @@
     "isSamplePrice": false,
     "resultsOut": true,
     "whatChanged": "Q2 FY27 results are out. Revenue was ₹73,188 Cr, up 11.2% from last year.",
+    "recentPrices": [2562, 2549.5, 2555, 2537, 2530.25, 2518.85, 2506],
     "keyNumbers": [
       { "label": "Market cap", "value": "₹9,06,000 Cr" },
       { "label": "Price to earnings", "value": "18.0" },
@@ -24,6 +25,7 @@
     "isSamplePrice": true,
     "resultsOut": true,
     "whatChanged": "Q2 FY27 results are out. Revenue from operations was ₹19,635.94 Cr.",
+    "recentPrices": [388, 391.5, 389, 393.2, 396.4, 395.06, 400],
     "keyNumbers": [
       { "label": "Market cap", "value": "₹1,28,000 Cr" },
       { "label": "Price to earnings", "value": "30.0" },
@@ -40,6 +42,7 @@
     "isSamplePrice": true,
     "resultsOut": false,
     "whatChanged": "No new results in this demo.",
+    "recentPrices": [1512, 1506, 1498.5, 1488, 1491, 1494.02, 1500],
     "keyNumbers": [
       { "label": "Market cap", "value": "₹6,22,000 Cr" },
       { "label": "Price to earnings", "value": "22.0" },
@@ -56,6 +59,7 @@
     "isSamplePrice": true,
     "resultsOut": false,
     "whatChanged": "No new results in this demo.",
+    "recentPrices": [991, 996, 994.5, 1001, 1006, 1003.51, 1000],
     "keyNumbers": [
       { "label": "Market cap", "value": "₹15,35,000 Cr" },
       { "label": "Price to earnings", "value": "20.0" },
@@ -72,6 +76,7 @@
     "isSamplePrice": true,
     "resultsOut": false,
     "whatChanged": "No new results in this demo.",
+    "recentPrices": [1418, 1426, 1431, 1422, 1435, 1437.78, 1450],
     "keyNumbers": [
       { "label": "Market cap", "value": "₹19,60,000 Cr" },
       { "label": "Price to earnings", "value": "24.0" },
@@ -88,6 +93,7 @@
     "isSamplePrice": true,
     "resultsOut": false,
     "whatChanged": "No new results in this demo.",
+    "recentPrices": [424, 422.5, 418, 416.5, 419, 420, 420],
     "keyNumbers": [
       { "label": "Market cap", "value": "₹5,26,000 Cr" },
       { "label": "Price to earnings", "value": "25.0" },

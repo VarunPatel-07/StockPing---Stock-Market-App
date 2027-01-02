@@ -9,6 +9,14 @@ export const colors = {
   red: '#C62828',
 };
 
+// 8-point grid. xs is a half step, only for text that belongs together.
+export const spacing = {
+  xs: 4,
+  sm: 8,
+  md: 16,
+  xl: 32,
+};
+
 export const textStyles = StyleSheet.create({
   title: { fontSize: 20, fontWeight: '600', color: colors.text },
   heading: { fontSize: 16, fontWeight: '600', color: colors.text },

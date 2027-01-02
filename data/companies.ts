@@ -9,6 +9,7 @@ export type Company = {
   isSamplePrice: boolean;
   resultsOut: boolean;
   whatChanged: string;
+  recentPrices: number[];
   keyNumbers: { label: string; value: string }[];
 };
 
