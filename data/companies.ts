@@ -3,6 +3,7 @@ import companiesJson from './companies.json';
 export type Company = {
   symbol: string;
   name: string;
+  about: string;
   price: number;
   changePercent: number;
   priceDate: string;

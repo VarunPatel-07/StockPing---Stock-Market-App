@@ -1,6 +1,7 @@
 import { Link, useLocalSearchParams } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
+import { ExpandableSection } from '../../components/ExpandableSection';
 import { PriceChange } from '../../components/PriceChange';
 import { PriceChart } from '../../components/PriceChart';
 import { spacing, textStyles } from '../../components/theme';
@@ -66,6 +67,26 @@ export default function Company() {
             </View>
           ))}
         </View>
+      </View>
+
+      <View>
+        <ExpandableSection title="About the company">
+          <Text style={textStyles.body}>{company.about}</Text>
+        </ExpandableSection>
+        <ExpandableSection title="What the key numbers mean">
+          <Text style={textStyles.body}>Market cap: the total value of all the company's shares.</Text>
+          <Text style={textStyles.body}>
+            Price to earnings: the share price divided by the yearly profit per share.
+          </Text>
+          <Text style={textStyles.body}>
+            52-week high and low: the highest and lowest share price in the past year.
+          </Text>
+        </ExpandableSection>
+        <ExpandableSection title="Where this data comes from">
+          <Text style={textStyles.body}>
+            This is a demo. Prices are saved in the app and are not live. Anything marked "Sample" is made up.
+          </Text>
+        </ExpandableSection>
       </View>
     </ScrollView>
   );
