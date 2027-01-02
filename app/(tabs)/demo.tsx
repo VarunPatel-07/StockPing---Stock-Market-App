@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-import { textStyles } from '../../components/theme';
+import { spacing, textStyles } from '../../components/theme';
 
 export default function DemoControls() {
   return (
@@ -11,5 +11,5 @@ export default function DemoControls() {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, padding: 16 },
+  screen: { flex: 1, padding: spacing.md },
 });
