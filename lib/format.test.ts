@@ -1,4 +1,4 @@
-import { formatChange, formatDate, formatPrice } from './format';
+import { formatAge, formatChange, formatDate, formatPrice } from './format';
 
 test('price has a rupee sign and two decimals', () => {
   expect(formatPrice(2506)).toBe('₹2,506.00');
@@ -22,4 +22,11 @@ test('no change has no sign', () => {
 
 test('date is short and readable', () => {
   expect(formatDate('2027-01-01')).toBe('1 Jan 2027');
+});
+
+test('age is shown in minutes, then hours', () => {
+  const minute = 60_000;
+  expect(formatAge(0, 30_000)).toBe('Just now');
+  expect(formatAge(0, 20 * minute)).toBe('20 min old');
+  expect(formatAge(0, 60 * minute)).toBe('1 hr old');
 });
